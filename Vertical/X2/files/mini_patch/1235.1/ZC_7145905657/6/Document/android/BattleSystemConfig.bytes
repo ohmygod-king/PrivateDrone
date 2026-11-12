@@ -5008,7 +5008,7 @@ iMarkBit 第0位 是否开启持续技能功能默认是开启 配置就不开�
 	<SkillMonitor iEnable="1" />
   
   <!-- 开启国服飘字开关后，原始动画替换成新动画 -->
-  <AFlyTextAnimChanges sNewFont="FlyFont_CN" iNewNumFontSize="24" iNewIconFontSize="18" iNewMsgFontSize="18" iNewNumSpaceingX="-16" iNewFlyPreformanceLv="0" Dict="SFlyTextAnim.sOriName"> Dict="SFlyTextAnim.sOriName">
+  <AFlyTextAnimChanges sNewFont="FlyFont_CN" iNewNumFontSize="13" iNewIconFontSize="10" iNewMsgFontSize="10" iNewNumSpaceingX="-14" iNewFlyPreformanceLv="0" Dict="SFlyTextAnim.sOriName"> Dict="SFlyTextAnim.sOriName">
     <SFlyTextAnim sOriName="piaozi" sNewName="piaozi_CN"  />
     <SFlyTextAnim sOriName="piaozi02" sNewName="piaozi02_CN"  />
     <SFlyTextAnim sOriName="piaoqian" sNewName="piaoqian_CN"  />
