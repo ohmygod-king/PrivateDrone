@@ -11,9 +11,9 @@
   <ACameraConfig>
     <SCamera iIndex="1">
       <!--高-->
-      <SCameraCamp iId="1" fPosX="14.19" fPosY="-17.69" fPosZ="14.11" fRotX="42.86" fRotY="44.9" fRotZ="-0.07" fFov="0" fScreenPtCastDis="25"/>
-      <SCameraCamp iId="2" fPosX="-14.19" fPosY="-17.69" fPosZ="-14.11" fRotX="42.86" fRotY="-134.1" fRotZ="-0.07" fFov="0" fScreenPtCastDis="25"/>
-      <SCameraCamp iId="3" fPosX="-14.19" fPosY="-17.69" fPosZ="-14.11" fRotX="42.86" fRotY="-134.1" fRotZ="-0.07" fScreenPtCastDis="25"/>
+      <SCameraCamp iId="1" fPosX="12.86" fPosY="-16.18" fPosZ="12.92" fRotX="42.86" fRotY="44.9" fRotZ="-0.07" fFov="0" fScreenPtCastDis="15"/>
+      <SCameraCamp iId="2" fPosX="-12.86" fPosY="-16.18" fPosZ="-12.92" fRotX="42.86" fRotY="-134.1" fRotZ="-0.07" fFov="0" fScreenPtCastDis="15"/>
+      <SCameraCamp iId="3" fPosX="-12.86" fPosY="-16.18" fPosZ="-12.92" fRotX="42.86" fRotY="-134.1" fRotZ="-0.07" fFov="0" fScreenPtCastDis="15"/>
       <SCameraCamp iId="4" fPosX="0.4" fPosY="-10.98" fPosZ="9.98" fRotX="45" fRotY="1.9" fRotZ="1.1" fScreenPtCastDis="15"/>
       <SCameraCamp iId="5" fPosX="-7" fPosY="-14" fPosZ="-10.75" fRotX="57" fRotY="-180" fRotZ="0" fScreenPtCastDis="15"/>
 	  <SCameraCamp iId="6" fPosX="9.47" fPosY="-36" fPosZ="-21.2" fRotX="55" fRotY="-180" fRotZ="0" fScreenPtCastDis="40"/>	
