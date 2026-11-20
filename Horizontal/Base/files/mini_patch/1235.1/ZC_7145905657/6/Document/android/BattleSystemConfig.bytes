@@ -14,13 +14,13 @@
       <SCameraCamp iId="1" fPosX="8.20" fPosY="-10.22" fPosZ="8.15" fRotX="39.65" fRotY="44.9" fRotZ="-0.07" fFov="0" fScreenPtCastDis="20"/>
       <SCameraCamp iId="2" fPosX="-8.20" fPosY="-10.22" fPosZ="-8.15" fRotX="39.65" fRotY="-134.1" fRotZ="-0.07" fFov="0" fScreenPtCastDis="20"/>
       <SCameraCamp iId="3" fPosX="-8.20" fPosY="-10.22" fPosZ="-8.15" fRotX="39.65" fRotY="-134.1" fRotZ="-0.07" fFov="0" fScreenPtCastDis="20"/>
-      <SCameraCamp iId="4" fPosX="0.4" fPosY="-10.98" fPosZ="9.98" fRotX="45" fRotY="1.9" fRotZ="1.1" fScreenPtCastDis="15"/>
+      <SCameraCamp iId="4" fPosX="0.4" fPosY="-10.98" ffPosZ="9.98" fRotX="45" fRotY="1.9" fRotZ="1.1" fScreenPtCastDis="15"/>
       <SCameraCamp iId="5" fPosX="-7" fPosY="-14" fPosZ="-10.75" fRotX="57" fRotY="-180" fRotZ="0" fScreenPtCastDis="15"/>
 	  <SCameraCamp iId="6" fPosX="9.47" fPosY="-36" fPosZ="-21.2" fRotX="55" fRotY="-180" fRotZ="0" fScreenPtCastDis="40"/>	
       <SCameraCamp iId="7" fPosX="-9.47" fPosY="-36" fPosZ="21.2" fRotX="55" fRotY="0" fRotZ="0" fScreenPtCastDis="40"/>		
 	  <SCameraCamp iId="8" fPosX="-6.54" fPosY="-17" fPosZ="-6.27" fRotX="60" fRotY="-134.1" fRotZ="-0.07" fScreenPtCastDis="15"/><!--破晓行动-->
-	  <SCameraCamp iId="9" fPosX="9.27" fPosY="-13.29" fPosZ="9.22" fRotX="42.86" fRotY="44.9" fRotZ="-0.07" fScreenPtCastDis="40"/>
-	  <SCameraCamp iId="10" fPosX="-9.27" fPosY="-13.29" fPosZ="-9.22" fRotX="42.86" fRotY="-134.1" fRotZ="-0.07" fScreenPtCastDis="40"/> <!--新版乱斗相机-->
+	  <SCameraCamp iId="9" fPosX="7.9" fPosY="-11.9" fPosZ="8" fRotX="44.5" fRotY="44.9" fRotZ="-0.07" fScreenPtCastDis="40"/>
+	  <SCameraCamp iId="10" fPosX="-8.05" fPosY="-11.9" fPosZ="-7.63" fRotX="44.5" fRotY="-134.1" fRotZ="-0.07" fScreenPtCastDis="40"/> <!--新版乱斗相机-->
         <!--新版乱斗相机-->
     </SCamera>
     <SCamera iIndex="2">
@@ -676,7 +676,7 @@ sMinimalistRandHero1="701;702;703;704;705;709" sMinimalistRandHero2="801;802;803
   <!-- 引导第2  多长时间没有操作遥感关提示 (单位秒s)-->
   <!-- <AJoyStickTip iNoneOperateTime="30" /> -->
   <!-- 普攻 和 技能 弱引导提示 时间(s)    iAtkGuideTimeAfterJoystick  遥感操作完成后多久后才能触发 攻击引导（s）-->
-  <ASkillWeakGuide iNormalAtkNoUseTime="30" iSkillNoUseTime="50" iAtkGuideTimeAfterJoystick="10" /> 
+  <ASkillWeakGuide iNormalAtkNoUseTime="60" iSkillNoUseTime="100" iAtkGuideTimeAfterJoystick="20" /> 
   <!-- 引导第二关，血条显示警告的 血量百分比-->
   <AGuideBloodBarWarning iBloodPercent="30" fKeepTime="2.0" />
   <ALowRankAiParam iRankID="26" iStayShopTime="10000" iRoleLv="15">
@@ -5008,7 +5008,7 @@ iMarkBit 第0位 是否开启持续技能功能默认是开启 配置就不开�
 	<SkillMonitor iEnable="1" />
   
   <!-- 开启国服飘字开关后，原始动画替换成新动画 -->
-  <AFlyTextAnimChanges sNewFont="FlyFont_CN" iNewNumFontSize="13" iNewIconFontSize="10" iNewMsgFontSize="10" iNewNumSpaceingX="-14" iNewFlyPreformanceLv="0" Dict="SFlyTextAnim.sOriName"> Dict="SFlyTextAnim.sOriName">
+  <AFlyTextAnimChanges sNewFont="FlyFont_CN" iNewNumFontSize="14" iNewIconFontSize="18" iNewMsgFontSize="24" iNewNumSpaceingX="-16" iNewFlyPreformanceLv="0" Dict="SFlyTextAnim.sOriName">
     <SFlyTextAnim sOriName="piaozi" sNewName="piaozi_CN"  />
     <SFlyTextAnim sOriName="piaozi02" sNewName="piaozi02_CN"  />
     <SFlyTextAnim sOriName="piaoqian" sNewName="piaoqian_CN"  />
@@ -6645,10 +6645,6 @@ iProtectLv：保护等级。
 			<ASingSkillExtra iSkillID="12630" iType="1" iUseDefaultIconWhenBack="1" fOffsetY="22" arrayiCutLinePos1="75;1" sCutIcons="Atlas_BattleEffect_Hero126_add/zc_pic_jiantou_lv_01"/>
 			<ASingSkillExtra iSkillID="12650" iType="1" iUseDefaultIconWhenBack="1" fOffsetY="22" arrayiCutLinePos1="80;1" sCutIcons="Atlas_BattleEffect_Hero126_add/zc_pic_jiantou_lv_01" />
 	</ASkillExtra>
-	<ASkillSpextraConfig>
-		<SkillSpextra iId="11010" iNeedlevl="" sSkillfinish="skill1_b" fSpeedOfAction0="1.3" fSpeedOfAction1="1.5" />  
-		<SkillSpextra iId="11011" iNeedlevl="" sSkillfinish="skill1_b" fSpeedOfAction0="1.3" fSpeedOfAction1="1.5" />  
-	</ASkillSpextraConfig>
 
   <!-- 指定英雄，指定动画，新播动画和当前动画同名时，强制从头播放，不Cross,防止滑步-->
 	<SameAnimForcePlay>
@@ -6769,18 +6765,18 @@ iProtectLv：保护等级。
 	--> 
   <ParticleStrategy Dict="ParticleStrategyItem.iId" fMaxDis="6" fIntervalConditonTime="0.1" fIntervalDurTime="1" iPlyerNum="6">
 	<ParticleStrategyItem iId="100" > 
-                        <ParticleStrategyParams iId="1" iMiniScore="0" iMaxScore="0" iAlpha="600" iMaxParticles="600" iHide="" iAlpha1="600" iMaxParticles1="600" iHide1="" iAlpha2="600" iMaxParticles2="600" iHide2="" iAlpha3="600" iMaxParticles3="600" iHide3="" iSoundPlay="1000"/>
-                        <ParticleStrategyParams iId="2" iMiniScore="0" iMaxScore="0" iAlpha="600" iMaxParticles="600" iHide="" iAlpha1="600" iMaxParticles1="600" iHide1="" iAlpha2="600" iMaxParticles2="600" iHide2="" iAlpha3="600" iMaxParticles3="600" iHide3="" iSoundPlay="1000"/>
-                        <ParticleStrategyParams iId="3" iMiniScore="0" iMaxScore="0" iAlpha="600" iMaxParticles="600" iHide="" iAlpha1="600" iMaxParticles1="600" iHide1="" iAlpha2="600" iMaxParticles2="600" iHide2="" iAlpha3="600" iMaxParticles3="600" iHide3="" iSoundPlay="1000"/>
-                        <ParticleStrategyParams iId="4" iMiniScore="0" iMaxScore="0" iAlpha="600" iMaxParticles="600" iHide="" iAlpha1="600" iMaxParticles1="600" iHide1="" iAlpha2="600" iMaxParticles2="600" iHide2="" iAlpha3="600" iMaxParticles3="600" iHide3="" iSoundPlay="1000"/>
-                        <ParticleStrategyParams iId="5" iMiniScore="0" iMaxScore="0" iAlpha="600" iMaxParticles="600" iHide="" iAlpha1="600" iMaxParticles1="600" iHide1="" iAlpha2="600" iMaxParticles2="600" iHide2="" iAlpha3="600" iMaxParticles3="600" iHide3="" iSoundPlay="1000"/>
-                        <ParticleStrategyParams iId="6" iMiniScore="0" iMaxScore="0" iAlpha="600" iMaxParticles="600" iHide="" iAlpha1="600" iMaxParticles1="600" iHide1="" iAlpha2="600" iMaxParticles2="600" iHide2="" iAlpha3="600" iMaxParticles3="600" iHide3="" iSoundPlay="1000"/>
+                        <ParticleStrategyParams iId="1" iMiniScore="0" iMaxScore="0" iAlpha="800" iMaxParticles="1000" iHide="" iAlpha1="800" iMaxParticles1="1000" iHide1="" iAlpha2="800" iMaxParticles2="1000" iHide2="" iAlpha3="800" iMaxParticles3="1000" iHide3="" iSoundPlay="1000"/>
+                        <ParticleStrategyParams iId="2" iMiniScore="0" iMaxScore="0" iAlpha="800" iMaxParticles="1000" iHide="" iAlpha1="800" iMaxParticles1="1000" iHide1="" iAlpha2="800" iMaxParticles2="1000" iHide2="" iAlpha3="800" iMaxParticles3="1000" iHide3="" iSoundPlay="1000"/>
+                        <ParticleStrategyParams iId="3" iMiniScore="0" iMaxScore="0" iAlpha="800" iMaxParticles="1000" iHide="" iAlpha1="800" iMaxParticles1="1000" iHide1="" iAlpha2="800" iMaxParticles2="1000" iHide2="" iAlpha3="800" iMaxParticles3="1000" iHide3="" iSoundPlay="1000"/>
+                        <ParticleStrategyParams iId="4" iMiniScore="0" iMaxScore="0" iAlpha="800" iMaxParticles="1000" iHide="" iAlpha1="800" iMaxParticles1="1000" iHide1="" iAlpha2="800" iMaxParticles2="1000" iHide2="" iAlpha3="800" iMaxParticles3="1000" iHide3="" iSoundPlay="1000"/>
+                        <ParticleStrategyParams iId="5" iMiniScore="0" iMaxScore="0" iAlpha="800" iMaxParticles="1000" iHide="" iAlpha1="800" iMaxParticles1="1000" iHide1="" iAlpha2="800" iMaxParticles2="1000" iHide2="" iAlpha3="800" iMaxParticles3="1000" iHide3="" iSoundPlay="1000"/>
+                        <ParticleStrategyParams iId="6" iMiniScore="0" iMaxScore="0" iAlpha="800" iMaxParticles="1000" iHide="" iAlpha1="800" iMaxParticles1="1000" iHide1="" iAlpha2="800" iMaxParticles2="1000" iHide2="" iAlpha3="800" iMaxParticles3="1000" iHide3="" iSoundPlay="1000"/>
                 </ParticleStrategyItem>
 
   <ParticleStrategyItem iId="200" > 
-                        <ParticleStrategyParams iId="1" iMiniScore="0" iMaxScore="0" iAlpha="600" iMaxParticles="600" iHide="" iAlpha1="600" iMaxParticles1="600" iHide1="" iAlpha2="600" iMaxParticles2="600" iHide2="" iAlpha3="600" iMaxParticles3="600" iHide3="" iSoundPlay="1000"/>
-                        <ParticleStrategyParams iId="2" iMiniScore="0" iMaxScore="0" iAlpha="600" iMaxParticles="600" iHide="" iAlpha1="600" iMaxParticles1="600" iHide1="" iAlpha2="600" iMaxParticles2="600" iHide2="" iAlpha3="600" iMaxParticles3="600" iHide3="" iSoundPlay="1000"/>
-                        <ParticleStrategyParams iId="3" iMiniScore="0" iMaxScore="0" iAlpha="330" iMaxParticles="600" iHide="" iAlpha1="330" iMaxParticles1="600" iHide1="" iAlpha2="330" iMaxParticles2="600" iHide2="" iAlpha3="600" iMaxParticles3="600" iHide3="" iSoundPlay="1000"/>
+                        <ParticleStrategyParams iId="1" iMiniScore="0" iMaxScore="0" iAlpha="1000" iMaxParticles="1000" iHide="" iAlpha1="1000" iMaxParticles1="1000" iHide1="" iAlpha2="1000" iMaxParticles2="1000" iHide2="" iAlpha3="800" iMaxParticles3="1000" iHide3="" iSoundPlay="1000"/>
+                        <ParticleStrategyParams iId="2" iMiniScore="0" iMaxScore="0" iAlpha="660" iMaxParticles="1000" iHide="" iAlpha1="660" iMaxParticles1="1000" iHide1="" iAlpha2="660" iMaxParticles2="1000" iHide2="" iAlpha3="800" iMaxParticles3="1000" iHide3="" iSoundPlay="1000"/>
+                        <ParticleStrategyParams iId="3" iMiniScore="0" iMaxScore="0" iAlpha="330" iMaxParticles="1000" iHide="" iAlpha1="330" iMaxParticles1="1000" iHide1="" iAlpha2="330" iMaxParticles2="1000" iHide2="" iAlpha3="800" iMaxParticles3="1000" iHide3="" iSoundPlay="1000"/>
                 </ParticleStrategyItem>              
 	</ParticleStrategy>
 
